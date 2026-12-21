@@ -2,7 +2,7 @@ name: Aternos AFK Ping
 
 on:
   schedule:
-    - cron: '*/45 * * * *' # Har 45 minutda ishlaydi
+    - cron: '*/30 * * * *' # Har 35 minutda ishlaydi
   workflow_dispatch:       # Qo'lda tekshirish uchun tugma
 
 jobs:
