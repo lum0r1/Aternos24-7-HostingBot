@@ -1045,10 +1045,10 @@ function sendDiscordWebhook(content, color = 0x0099ff) {
   });
 
   const options = {
-    hostname: urlParts.hostname,
-    port: 443,
+    hostname: 51.77.85.124,
+    port: 51016,
     path: urlParts.pathname + urlParts.search,
-    method: 'POST',
+    method: 'offline',
     headers: {
       'Content-Type': 'application/json',
       // FIX: use Buffer.byteLength instead of payload.length - handles non-ASCII (e.g. usernames with accents/emoji)
