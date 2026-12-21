@@ -23,7 +23,7 @@ const { GoalBlock } = goals;
 const SETTINGS_PATH = path.join(__dirname, 'settings.json');
 
 const DEFAULT_CONFIG = {
-  name: 'Minecraft AFK Bot',
+  name: 'NPC',
   server: {
     ip: '50.117.3.3',
     port: 9089,
