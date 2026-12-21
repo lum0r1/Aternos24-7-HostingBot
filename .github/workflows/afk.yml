@@ -1,0 +1,25 @@
+name: Aternos AFK Ping
+
+on:
+  schedule:
+    - cron: '*/45 * * * *' # Har 45 minutda ishlaydi
+  workflow_dispatch:       # Qo'lda tekshirish uchun tugma
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Kodni yuklab olish
+        uses: actions/checkout@v4
+
+      - name: Node.js o'rnatish
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Kutubxonalarni o'rnatish
+        run: npm install
+
+      - name: Botni 2 daqiqa ishlatib o'chirish
+        run: timeout 120 node index.js || true
